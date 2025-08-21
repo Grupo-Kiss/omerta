@@ -1,0 +1,17 @@
+# Ren'Py backup files
+*.rpyb
+*.bak
+
+# Ren'Py compiled files
+*.rpyc
+*.rpymc
+
+# Log files
+log.txt
+errors.txt
+traceback.txt
+
+# Other
+saves/
+cache/
+tl/

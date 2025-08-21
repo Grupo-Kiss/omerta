@@ -1,0 +1,58 @@
+## Lista de Tareas Pendientes - Omerta
+
+### 1. Desarrollo de la Historia
+
+**Rama de la Lealtad:**
+- [ ] Continuar la historia de Gian Marco tras ser reclutado por Don Costello (desde la etiqueta `confesar_turco`).
+- [ ] Desarrollar la rama en la que Gian Marco huye de la escena del crimen (etiqueta `huir_escena`).
+- [ ] Desarrollar la rama en la que Gian Marco es expulsado por su silencio (etiqueta `silencio_costello`).
+
+**Rama del Solitario:**
+- [ ] Continuar la historia tras la planificación del robo al camión de los Moretti (desde la etiqueta `plan_sigilo`).
+- [ ] Desarrollar la rama en la que Gian Marco roba el almacén por la fuerza (etiqueta `plan_fuerza`).
+
+### 2. Elementos Visuales
+
+**Estilo General:**
+- [ ] Definir un estilo visual coherente (ej. noir, semi-realista, etc.) para personajes y fondos.
+
+**Sprites de Personajes:**
+- [ ] Crear los archivos de imagen para los siguientes personajes:
+    - Gian Marco (`e`)
+    - Figura Misteriosa (`f`)
+    - Don Costello (`c`)
+    - Hombre Corpulento (`h`)
+    - Sombra (`s`)
+    - Hombre de Traje (`h2`)
+    - El Flaco Ariel (`fa`)
+    - Dueño del bar (`db`)
+
+**Imágenes de Fondo:**
+- [ ] Crear los archivos de imagen para los siguientes escenarios:
+    - `bg_room.png` (Habitación inicial)
+    - `bg_street_night.png` (Calle de noche)
+    - `bg_luxurious_room.png` (Estudio de Don Costello en San Telmo)
+    - `bg_dark_alley.png` (Callejón de la entrega)
+    - `bg_warehouse_night.png` (Almacén de los Moretti)
+
+**Interfaz Gráfica (GUI):**
+- [ ] Personalizar la caja de texto, los menús y los botones para que se ajusten a la estética del juego.
+- [ ] Seleccionar e implementar fuentes personalizadas.
+
+### 3. Elementos Sonoros
+
+**Efectos de Sonido (SFX):**
+- [ ] Crear y/o encontrar los siguientes sonidos (y colocarlos en la carpeta `game/audio/`):
+    - `ticktock.ogg` (o similar) para el temporizador.
+    - Sonido de disparo para la escena del asesinato.
+    - Sonido de puerta chirriando.
+    - Sonidos de ambiente para las localizaciones (bar, calle, etc.).
+
+**Música:**
+- [ ] Seleccionar y añadir música de fondo (ej. tango, jazz) para las diferentes escenas y estados de ánimo.
+
+### 4. Mejoras de Jugabilidad
+
+- [ ] Explorar e implementar un sistema de inventario.
+- [ ] Explorar e implementar QTEs (Quick Time Events) para las escenas de acción.
+- [ ] Desarrollar el uso de la información/pistas como un recurso tangible.

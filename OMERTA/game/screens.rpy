@@ -114,7 +114,7 @@ screen say(who, what):
     ## Si hay una imagen lateral, la muestra encima del texto. No la muestra en
     ## la variante de teléfono - no hay lugar.
     if not renpy.variant("small"):
-        add SideImage() xalign 0.0 yalign 1.0
+        pass
 
 
 ## Permite que el 'namebox' pueda ser estilizado en el objeto 'Character'.
@@ -205,9 +205,10 @@ style input:
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#choice
 
-screen choice(items):
+screen choice(items, timeout=None):
 
-    timer 5.0 action item.action
+    if timeout:
+        timer timeout action items[-1].action
 
     vbox:
         style_prefix "choice"
@@ -266,33 +267,32 @@ screen stats_screen():
     style_prefix "stats"
 
     frame:
-        xalign 1.0
-        yalign 0.0
-        xoffset -10
-        yoffset 10
+        xalign 0.0
+        yalign 0.5
+        xoffset 10
 
         vbox:
             label _("Estadísticas")
 
             null height 10
 
-            hbox:
+            vbox:
                 label _("Lealtad:")
                 bar value lealtad range 100
 
-            hbox:
+            vbox:
                 label _("Respeto:")
                 bar value respeto range 100
 
-            hbox:
+            vbox:
                 label _("Karma:")
                 bar value karma range 100
 
-            hbox:
+            vbox:
                 label _("Salud:")
                 bar value salud range 100
 
-            hbox:
+            vbox:
                 label _("Astucia:")
                 bar value astucia range 100
 
@@ -317,18 +317,22 @@ style quick_button_text:
 style stats_frame is frame:
     background "#00000080"
     padding (10, 10)
+    xsize 180
 
 style stats_label_text is gui_text:
     color "#ffffff"
     size 18
+    xalign 0.5
 
 style stats_bar is bar:
-    xsize 200
+    xsize 150
     ysize 15
+    xalign 0.5
 
 style stats_label is label_text:
     color "#ffffff"
     size 20
+    xalign 0.5
 
 
 ################################################################################
@@ -1668,3 +1672,31 @@ style slider_vbox:
 style slider_slider:
     variant "small"
     xsize 900
+
+################################################################################
+## Pantalla de Estadísticas
+################################################################################
+
+screen stats_display():
+    zorder 100
+    
+    # Panel superior con estadísticas
+    frame:
+        background Frame("gui/frame.png", 10, 10)
+        xpos 10
+        ypos 10
+        
+        hbox:
+            spacing 30
+            
+            # Dinero
+            text "Dinero: $[dinero]" size 18 color "#FFD700"
+            
+            # Estado/Rango
+            text "Estado: [obtener_escala_reputacion()]" size 18 color "#87CEEB"
+            
+            # Salud
+            text "Salud: [salud]/100" size 18 color "#FF6B6B"
+            
+            # Reputación
+            text "Reputación: [calcular_reputacion_total()]" size 18 color "#98FB98"

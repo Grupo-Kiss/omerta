@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local export artifacts (the published web build lives in docs/)
+export/
+
+# macOS
+.DS_Store
+**/.DS_Store
